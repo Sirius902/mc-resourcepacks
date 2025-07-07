@@ -1,4 +1,8 @@
 {
+  "music.creative": {
+    "replace": true,
+    "sounds": [{ "name": "music.game", "type": "event" }]
+  },
   "music.game": {
     "sounds": [
       { "name": "music/game/creative/creative1", "stream": true },
