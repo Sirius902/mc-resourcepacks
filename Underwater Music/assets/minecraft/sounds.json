@@ -1,0 +1,5 @@
+{
+  "music.game": {
+    "sounds": [{ "name": "music.under_water", "type": "event" }]
+  }
+}
