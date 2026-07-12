@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "The original C418 (Volume Alpha) Survival overworld music. Layer on top of No Survival Music.",
+    "pack_format": 81,
+    "supported_formats": [19, 81]
+  }
+}

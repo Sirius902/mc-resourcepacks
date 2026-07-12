@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Silences all Survival overworld music. Base layer — stack the music packs you want on top.",
+    "pack_format": 18,
+    "supported_formats": [1, 18]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "music.game": {
+    "sounds": [
+      { "name": "music/game/a_familiar_room", "stream": true, "volume": 0.4 },
+      { "name": "music/game/comforting_memories", "stream": true, "volume": 0.4 },
+      { "name": "music/game/featherfall", "stream": true, "volume": 0.4 },
+      { "name": "music/game/floating_dream", "stream": true, "volume": 0.4 },
+      { "name": "music/game/komorebi", "stream": true, "volume": 0.8 },
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4 },
+      { "name": "music/game/one_more_day", "stream": true, "volume": 0.4 },
+      { "name": "music/game/puzzlebox", "stream": true, "volume": 0.4 },
+      { "name": "music/game/watcher", "stream": true, "volume": 0.4 },
+      { "name": "music/game/yakusoku", "stream": true, "volume": 0.8 }
+    ]
+  },
+  "music.overworld.badlands": {
+    "sounds": [
+      { "name": "music/game/crescent_dunes", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/echo_in_the_wind", "stream": true, "volume": 0.4 },
+      { "name": "music/game/featherfall", "stream": true, "volume": 0.4 },
+      { "name": "music/game/one_more_day", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.bamboo_jungle": {
+    "sounds": [
+      { "name": "music/game/bromeliad", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.cherry_grove": {
+    "sounds": [
+      { "name": "music/game/bromeliad", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/echo_in_the_wind", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/featherfall", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.deep_dark": {
+    "sounds": [
+      { "name": "music/game/ancestry", "stream": true },
+      { "name": "music/game/deeper", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.desert": {
+    "sounds": [
+      { "name": "music/game/crescent_dunes", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/one_more_day", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.dripstone_caves": {
+    "sounds": [
+      { "name": "music/game/an_ordinary_day", "stream": true },
+      { "name": "music/game/deeper", "stream": true, "volume": 0.4 },
+      { "name": "music/game/eld_unknown", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/endless", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/infinite_amethyst", "stream": true, "volume": 0.4 },
+      { "name": "music/game/pokopoko", "stream": true, "volume": 0.8, "weight": 2 },
+      { "name": "music/game/wending", "stream": true, "volume": 0.4, "weight": 2 }
+    ]
+  },
+  "music.overworld.flower_forest": {
+    "sounds": [
+      { "name": "music/game/bromeliad", "stream": true, "volume": 0.4 },
+      { "name": "music/game/echo_in_the_wind", "stream": true, "volume": 0.4 },
+      { "name": "music/game/featherfall", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.forest": {
+    "sounds": [
+      { "name": "music/game/bromeliad", "stream": true, "volume": 0.4 },
+      { "name": "music/game/comforting_memories", "stream": true, "volume": 0.4 },
+      { "name": "music/game/floating_dream", "stream": true, "volume": 0.4 },
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4 },
+      { "name": "music/game/one_more_day", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/aerie", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/firebugs", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/labyrinthine", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.frozen_peaks": {
+    "sounds": [{ "name": "music/game/stand_tall", "stream": true, "volume": 0.4, "weight": 2 }]
+  },
+  "music.overworld.grove": {
+    "sounds": [
+      { "name": "music/game/comforting_memories", "stream": true, "volume": 0.4 },
+      { "name": "music/game/eld_unknown", "stream": true, "volume": 0.4 },
+      { "name": "music/game/endless", "stream": true, "volume": 0.4 },
+      { "name": "music/game/infinite_amethyst", "stream": true, "volume": 0.4 },
+      { "name": "music/game/pokopoko", "stream": true, "volume": 0.8 },
+      { "name": "music/game/wending", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.jagged_peaks": {
+    "sounds": [
+      { "name": "music/game/eld_unknown", "stream": true, "volume": 0.4 },
+      { "name": "music/game/endless", "stream": true, "volume": 0.4 },
+      { "name": "music/game/floating_dream", "stream": true, "volume": 0.4 },
+      { "name": "music/game/pokopoko", "stream": true, "volume": 0.8 },
+      { "name": "music/game/stand_tall", "stream": true, "volume": 0.4 },
+      { "name": "music/game/wending", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.jungle": {
+    "sounds": [
+      { "name": "music/game/bromeliad", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/left_to_bloom", "volume": 0.4 }
+    ]
+  },
+  "music.overworld.lush_caves": {
+    "sounds": [
+      { "name": "music/game/an_ordinary_day", "stream": true, "weight": 2 },
+      { "name": "music/game/echo_in_the_wind", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/featherfall", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/floating_dream", "stream": true, "weight": 2 },
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4, "weight": 4 },
+      { "name": "music/game/one_more_day", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/swamp/aerie", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/firebugs", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/labyrinthine", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.meadow": {
+    "sounds": [
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4 },
+      { "name": "music/game/one_more_day", "stream": true, "volume": 0.4, "weight": 2 }
+    ]
+  },
+  "music.overworld.old_growth_taiga": {
+    "sounds": [
+      { "name": "music/game/comforting_memories", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/floating_dream", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/one_more_day", "stream": true, "volume": 0.4, "weight": 3 },
+      { "name": "music/game/swamp/aerie", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/firebugs", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/labyrinthine", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.snowy_slopes": {
+    "sounds": [
+      { "name": "music/game/an_ordinary_day", "stream": true, "volume": 0.4 },
+      { "name": "music/game/one_more_day", "stream": true, "volume": 0.4 },
+      { "name": "music/game/pokopoko", "stream": true, "volume": 0.8 },
+      { "name": "music/game/stand_tall", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.sparse_jungle": {
+    "sounds": [
+      { "name": "music/game/bromeliad", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/left_to_bloom", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.stony_peaks": {
+    "sounds": [
+      { "name": "music/game/eld_unknown", "volume": 0.4, "weight": 2 },
+      { "name": "music/game/endless", "stream": true, "volume": 0.4 },
+      { "name": "music/game/stand_tall", "stream": true, "volume": 0.4, "weight": 2 },
+      { "name": "music/game/wending", "stream": true, "volume": 0.4 }
+    ]
+  },
+  "music.overworld.swamp": {
+    "sounds": [
+      { "name": "music/game/swamp/aerie", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/firebugs", "stream": true, "volume": 0.4 },
+      { "name": "music/game/swamp/labyrinthine", "stream": true, "volume": 0.4 }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "music.overworld.deep_dark": {
+    "replace": true,
+    "sounds": [{ "name": "music/game/ancestry", "stream": true }]
+  }
+}

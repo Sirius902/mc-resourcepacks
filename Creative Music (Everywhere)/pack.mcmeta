@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Adds Creative Mode music to all of Survival, including every biome.",
+    "pack_format": 81,
+    "supported_formats": [19, 81]
+  }
+}

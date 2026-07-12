@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "The 2021+ overworld music (Lena Raine, Kumi Tanioka, Aaron Cherof). Layer on top of No Survival Music.",
+    "pack_format": 18,
+    "supported_formats": [1, 18]
+  }
+}
